@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB 工程师"
+  short_description: "嘉立创 EDA 原理图、布局布线、网表核对与制板前审查"
+  default_prompt: "使用 $pcb-engineer 设计或复核这块板，列出验证证据和剩余风险。"
